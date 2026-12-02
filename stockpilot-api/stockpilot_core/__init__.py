@@ -1,1 +1,0 @@
-"""StockPilot application modules."""
