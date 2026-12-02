@@ -37,6 +37,10 @@
 
 [לפרויקט בדיקת הנוכחות העסקית ולהוראות ההרצה](business-footprint-review/README.md)
 
+## הדגמות בדפדפן
+
+[פנקס טעימות בשוק תלפיות](https://eyal-alizade.github.io/programming-automation-portfolio/demos/tasting-notebook/) — קונספט עצמאי לסיור עם שלוש תחנות לדוגמה ושמירת טעימות. [לכל ההדגמות](https://eyal-alizade.github.io/programming-automation-portfolio/demos/)
+
 ## עוד דוגמאות
 
 | כלי | מה הוא עושה |
